@@ -1,7 +1,7 @@
 {
     "app-id": "io.github.klassenserver7b.danceinterpreter-rs",
     "runtime": "org.freedesktop.Platform",
-    "runtime-version": "25.08",
+    "runtime-version": "26.08",
     "sdk": "org.freedesktop.Sdk",
     "sdk-extensions" : [
         "org.freedesktop.Sdk.Extension.rust-stable"
@@ -41,7 +41,7 @@
                 {
                     "type":   "git",
                     "url":    "https://github.com/klassenserver7b/danceinterpreter-rs",
-                    "commit": "e753e35f8e0525ec98a403f0ee9b3d4066c9970e"
+                    "commit": "e8da4c1c46cd9ecce19a6dce8c6cfcb92b7582d9"
                 },
                 "cargo-sources.json"
             ]
