@@ -41,7 +41,7 @@
                 {
                     "type":   "git",
                     "url":    "https://github.com/klassenserver7b/danceinterpreter-rs",
-                    "commit": "cdef852da5adda62ffa227fbed6c851c0c0bd1b6"
+                    "commit": "c99dc2e5c65a5196af697a0706ad5cd9eb090b0d"
                 },
                 "cargo-sources.json"
             ]
